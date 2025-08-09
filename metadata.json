@@ -1,0 +1,5 @@
+{
+  "name": "Tweet Card Generator",
+  "description": "An application to create beautiful, shareable images of tweets. Customize the content, user details, and images, then download the final card as a PNG.",
+  "requestFramePermissions": []
+}
